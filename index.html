@@ -521,13 +521,14 @@
       <!-- Animated GitOps pipeline card -->
       <div class="pipeline" aria-label="Example GitOps release pipeline">
         <div class="pipeline-head">
-          <span class="title">release · ebs-platform</span>
+          <span class="title">release · msi-platform</span>
           <span class="tag" id="pipeStatus">● syncing</span>
         </div>
         <div class="stages" id="stages">
           <div class="stage"><span class="ico"></span><span class="name">git push → main</span><span class="meta">GitHub</span></div>
-          <div class="stage"><span class="ico"></span><span class="name">build &amp; test</span><span class="meta">Rio (GH Actions)</span></div>
-          <div class="stage"><span class="ico"></span><span class="name">docker build (multi-stage)</span><span class="meta">−40% size</span></div>
+          <div class="stage"><span class="ico"></span><span class="name">build &amp; test</span><span class="meta">GitHub Actions</span></div>
+          <div class="stage"><span class="ico"></span><span class="name">gitleaks + trivy scan</span><span class="meta">DevSecOps</span></div>
+          <div class="stage"><span class="ico"></span><span class="name">docker build (multi-stage)</span><span class="meta">−50% size</span></div>
           <div class="stage"><span class="ico"></span><span class="name">terraform plan / apply</span><span class="meta">IaC</span></div>
           <div class="stage"><span class="ico"></span><span class="name">argocd sync</span><span class="meta">GitOps</span></div>
           <div class="stage"><span class="ico"></span><span class="name">canary 10% → 50% → 100%</span><span class="meta">Argo Rollouts</span></div>
@@ -546,9 +547,9 @@
     <div class="stats">
       <div class="stat reveal"><div class="stat-num">5 yrs</div><div class="stat-label">DevOps &amp; SRE on AWS</div></div>
       <div class="stat reveal"><div class="stat-num">99.9%</div><div class="stat-label">Service uptime achieved</div></div>
-      <div class="stat reveal"><div class="stat-num">~40%</div><div class="stat-label">Smaller Docker images</div></div>
-      <div class="stat reveal"><div class="stat-num">50%</div><div class="stat-label">Faster CI/CD pipelines</div></div>
-      <div class="stat reveal"><div class="stat-num">30%</div><div class="stat-label">Lower infrastructure cost</div></div>
+      <div class="stat reveal"><div class="stat-num">~50%</div><div class="stat-label">Smaller Docker images</div></div>
+      <div class="stat reveal"><div class="stat-num">~40%</div><div class="stat-label">Faster CI/CD pipelines</div></div>
+      <div class="stat reveal"><div class="stat-num">1h → mins</div><div class="stat-label">Automated repo setup</div></div>
     </div>
   </div>
 
@@ -563,7 +564,7 @@
         <div class="skill-card reveal">
           <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.7-9h1.8a4.5 4.5 0 1 1 0 9z"/></svg></span>Cloud Platform · AWS</h3>
           <div class="chips">
-            <span class="chip">EKS</span><span class="chip">EC2</span><span class="chip">S3</span><span class="chip">IAM</span><span class="chip">VPC</span><span class="chip">ELB</span><span class="chip">Auto Scaling</span><span class="chip">CloudWatch</span><span class="chip">Lambda</span><span class="chip">Route53</span><span class="chip">CloudFront</span><span class="chip">SQS</span><span class="chip">SNS</span><span class="chip">RDS</span><span class="chip">DynamoDB</span><span class="chip">API Gateway</span>
+            <span class="chip">EKS</span><span class="chip">EC2</span><span class="chip">S3</span><span class="chip">IAM</span><span class="chip">VPC</span><span class="chip">ELB</span><span class="chip">Auto Scaling</span><span class="chip">CloudWatch</span><span class="chip">Lambda</span><span class="chip">Route 53</span><span class="chip">CloudFront</span><span class="chip">SQS</span><span class="chip">SNS</span><span class="chip">RDS</span><span class="chip">DynamoDB</span><span class="chip">API Gateway</span>
           </div>
         </div>
         <div class="skill-card reveal">
@@ -572,7 +573,7 @@
         </div>
         <div class="skill-card reveal">
           <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v3a6 6 0 0 0 6 6h3"/></svg></span>CI/CD &amp; Version Control</h3>
-          <div class="chips"><span class="chip">GitHub Actions (Rio)</span><span class="chip">ArgoCD</span><span class="chip">Argo Rollouts</span><span class="chip">Git</span><span class="chip">GitHub</span></div>
+          <div class="chips"><span class="chip">GitHub Actions</span><span class="chip">ArgoCD</span><span class="chip">Argo Rollouts</span><span class="chip">Git</span><span class="chip">GitHub</span></div>
         </div>
         <div class="skill-card reveal">
           <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></span>Infrastructure as Code</h3>
@@ -584,15 +585,19 @@
         </div>
         <div class="skill-card reveal">
           <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>Observability &amp; Incidents</h3>
-          <div class="chips"><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">PagerDuty</span></div>
+          <div class="chips"><span class="chip">PagerDuty</span><span class="chip">Prometheus Operator</span><span class="chip">Grafana</span></div>
         </div>
         <div class="skill-card reveal">
           <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>OS &amp; Networking</h3>
-          <div class="chips"><span class="chip">Linux</span><span class="chip">Nginx</span><span class="chip">DNS</span><span class="chip">Load Balancing</span><span class="chip">SSL/TLS</span><span class="chip">TCP/IP</span></div>
+          <div class="chips"><span class="chip">Linux</span><span class="chip">Nginx</span><span class="chip">DNS</span><span class="chip">SSL/TLS</span><span class="chip">TCP/IP</span></div>
         </div>
         <div class="skill-card reveal">
           <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span>DevOps Practices</h3>
-          <div class="chips"><span class="chip">GitOps</span><span class="chip">Blue-Green Deployment</span><span class="chip">Canary Deployment</span><span class="chip">Infrastructure Automation</span><span class="chip">Troubleshooting &amp; Production Support</span></div>
+          <div class="chips"><span class="chip">GitOps</span><span class="chip">Canary Deployment</span><span class="chip">Blue-Green Deployment</span></div>
+        </div>
+        <div class="skill-card reveal">
+          <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>Security</h3>
+          <div class="chips"><span class="chip">Gitleaks</span><span class="chip">Trivy</span></div>
         </div>
       </div>
     </div>
@@ -616,58 +621,57 @@
         </div>
 
         <div class="tabs" role="tablist" aria-label="Projects">
-          <button class="tab" role="tab" id="tab-ebs" aria-controls="proj-ebs" aria-selected="true">EBS Platform <small>DevOps</small></button>
-          <button class="tab" role="tab" id="tab-msi" aria-controls="proj-msi" aria-selected="false" tabindex="-1">MSI Platform <small>SRE</small></button>
+          <button class="tab" role="tab" id="tab-msi" aria-controls="proj-msi" aria-selected="true">MSI Platform <small>GitOps · IaC</small></button>
+          <button class="tab" role="tab" id="tab-ebs" aria-controls="proj-ebs" aria-selected="false" tabindex="-1">EBS Platform <small>Automation</small></button>
         </div>
 
-        <div class="project" id="proj-ebs" role="tabpanel" aria-labelledby="tab-ebs">
+        <div class="project" id="proj-msi" role="tabpanel" aria-labelledby="tab-msi">
           <div class="env">
             <span class="env-label">env:</span>
-            <span class="chip">AWS</span><span class="chip">Kubernetes</span><span class="chip">Helm</span><span class="chip">ArgoCD</span><span class="chip">Python</span><span class="chip">Rio (GitHub Actions)</span><span class="chip">Terraform</span>
+            <span class="chip">AWS EKS</span><span class="chip">Terraform</span><span class="chip">ArgoCD</span><span class="chip">Argo Rollouts</span><span class="chip">Helm</span><span class="chip">Kustomize</span><span class="chip">GitHub Actions</span><span class="chip">Docker</span><span class="chip">Gitleaks</span><span class="chip">Trivy</span>
           </div>
           <div class="proj-grid">
             <div>
               <h4>Responsibilities</h4>
               <ul class="bullets">
-                <li>Managed application deployments to AWS EKS using Helm charts and ArgoCD GitOps workflows</li>
-                <li>Configured and maintained CI pipelines using Rio for continuous integration</li>
-                <li>Developed Python automation scripts to manage GitHub repositories and configurations</li>
-                <li>Administered GitHub repositories including branch strategies and webhook integrations</li>
-                <li>Standardized pull request templates across multiple repositories to improve review process consistency</li>
+                <li>Provisioned and managed AWS infrastructure (VPC, EKS, IAM) as code using Terraform, with reusable modules and remote state in S3</li>
+                <li>Designed and maintained CI pipelines using GitHub Actions to automate builds, tests, and Docker image creation and publishing to the container registry</li>
+                <li>Integrated DevSecOps checks into CI pipelines: Gitleaks to detect hardcoded secrets in code and Trivy to scan container images for vulnerabilities</li>
+                <li>On-call SRE for production: Prometheus/Grafana monitoring, PagerDuty alerting, incident response and root cause analysis</li>
               </ul>
             </div>
             <div>
               <h4>Key achievements</h4>
               <ul class="wins">
-                <li>Implemented GitOps deployment using ArgoCD, <strong>eliminating manual releases</strong></li>
-                <li>Automated GitHub repository, branch and webhook creation using Python, <strong>eliminating manual configuration effort</strong></li>
-                <li>Optimized Docker images with multi-stage builds and efficient layer caching, <strong>reducing image size by ~40%</strong> and <strong>improving CI/CD pipeline performance by 50%</strong></li>
-                <li>Designed cloud-native architectures on API Gateway, Lambda and DynamoDB, achieving <strong>30% lower infrastructure cost</strong> and <strong>50% better scalability</strong></li>
+                <li>Implemented GitOps-based deployments on AWS EKS with ArgoCD and Argo Rollouts, using Helm and Kustomize, <strong>eliminating manual deployments</strong></li>
+                <li>Terraform modules enabled <strong>consistent, version-controlled deployments</strong> across environments</li>
+                <li>Optimized Docker images with multi-stage builds and efficient layer caching, <strong>reducing image size by ~50%</strong> and <strong>CI/CD pipeline execution time by ~40%</strong></li>
+                <li>Maintained <strong>99.9% uptime</strong> for production systems through proactive monitoring and alerting</li>
               </ul>
             </div>
           </div>
         </div>
 
-        <div class="project" id="proj-msi" role="tabpanel" aria-labelledby="tab-msi" hidden>
+        <div class="project" id="proj-ebs" role="tabpanel" aria-labelledby="tab-ebs" hidden>
           <div class="env">
             <span class="env-label">env:</span>
-            <span class="chip">AWS</span><span class="chip">Linux</span><span class="chip">PagerDuty</span><span class="chip">Splunk</span><span class="chip">Grafana</span>
+            <span class="chip">AWS EKS</span><span class="chip">Helm</span><span class="chip">GitHub Actions</span><span class="chip">Docker</span><span class="chip">Python</span><span class="chip">PyGithub</span>
           </div>
           <div class="proj-grid">
             <div>
               <h4>Responsibilities</h4>
               <ul class="bullets">
-                <li>Handled production incidents and on-call support</li>
-                <li>Performed root cause analysis and service restoration</li>
-                <li>Monitored system health and alerts</li>
+                <li>Developed Python automation scripts using PyGithub to provision repositories, branches, branch protection rules and webhooks</li>
+                <li>Managed application deployments to AWS EKS using Helm charts for consistent and repeatable releases</li>
+                <li>Configured and maintained CI pipelines using GitHub Actions to automate builds, tests and Docker image creation</li>
               </ul>
             </div>
             <div>
               <h4>Key achievements</h4>
               <ul class="wins">
-                <li>Improved service uptime to <strong>99.9%</strong> through proactive monitoring</li>
-                <li><strong>Reduced recurring incidents</strong> through automation and fixes</li>
-                <li>Created dashboards and alerts for <strong>faster detection of issues</strong></li>
+                <li>Reduced repository setup time from <strong>~1 hour to a few minutes</strong> through automated provisioning</li>
+                <li><strong>Eliminated setup errors and configuration drift</strong> with consistent configuration across repositories</li>
+                <li>Standardized pull request templates across multiple repositories to <strong>improve review consistency</strong> and enforce code review best practices</li>
               </ul>
             </div>
           </div>
@@ -701,12 +705,12 @@
         </div>
         <div class="chat-preview" aria-hidden="true">
           <div class="bubble q">How did Akhil remove manual releases?</div>
-          <div class="bubble a">He moved EBS Platform deployments to a GitOps model with ArgoCD and Helm on AWS EKS, so every release is a Git commit, synced automatically with no manual steps.</div>
+          <div class="bubble a">He moved MSI Platform deployments on AWS EKS to GitOps with ArgoCD and Argo Rollouts, using Helm and Kustomize, so every release is a Git commit, synced automatically with no manual steps.</div>
           <div class="bubble q">Is he Kubernetes certified?</div>
           <div class="bubble a">Yes. He holds the CKA, along with AWS Developer – Associate and HashiCorp Terraform Associate.</div>
           <div class="suggest">
             <button type="button" data-open-chat tabindex="-1">What's his EKS experience?</button>
-            <button type="button" data-open-chat tabindex="-1">Tell me about the cost savings</button>
+            <button type="button" data-open-chat tabindex="-1">How did he speed up CI/CD?</button>
           </div>
         </div>
       </div>
