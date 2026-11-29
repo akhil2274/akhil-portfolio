@@ -344,8 +344,15 @@
     .cert-logo.k8s { --c: var(--blue); }
     .cert h3 { font-size: 1.02rem; font-weight: 600; line-height: 1.35; }
     .cert .code { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); }
-    .cert .note { font-size: 0.78rem; color: var(--warn); margin-top: auto; }
+    .cert-foot { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .cert .note { font-size: 0.78rem; color: var(--warn); }
     .cert .note.active { color: var(--good); }
+    .verify {
+      display: inline-flex; align-items: center; gap: 5px; font-size: 0.78rem; font-weight: 600;
+      color: var(--accent-2); text-decoration: none; transition: color .2s;
+    }
+    .verify:hover { color: var(--accent); text-decoration: underline; }
+    .verify svg { width: 13px; height: 13px; }
 
     .edu {
       margin-top: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
@@ -550,7 +557,7 @@
       <div class="stat reveal"><div class="stat-num">99.9%</div><div class="stat-label">Service uptime achieved</div></div>
       <div class="stat reveal"><div class="stat-num">~50%</div><div class="stat-label">Smaller Docker images</div></div>
       <div class="stat reveal"><div class="stat-num">~40%</div><div class="stat-label">Faster CI/CD pipelines</div></div>
-      <div class="stat reveal"><div class="stat-num">1h → mins</div><div class="stat-label">Automated repo setup</div></div>
+      <div class="stat reveal"><div class="stat-num">1h → 2 min</div><div class="stat-label">Automated repo setup</div></div>
     </div>
   </div>
 
@@ -670,7 +677,7 @@
             <div>
               <h4>Key achievements</h4>
               <ul class="wins">
-                <li>Reduced repository setup time from <strong>~1 hour to a few minutes</strong> through automated provisioning</li>
+                <li>Reduced repository setup time from <strong>~1 hour to ~2 minutes</strong> through automated provisioning</li>
                 <li><strong>Eliminated setup errors and configuration drift</strong> with consistent configuration across repositories</li>
                 <li>Standardized pull request templates across multiple repositories to <strong>improve review consistency</strong> and enforce code review best practices</li>
               </ul>
@@ -732,7 +739,13 @@
             <h3>AWS Certified Developer – Associate</h3>
             <div class="code">DVA-C02 · Amazon Web Services</div>
           </div>
-          <div class="note active">Active</div>
+          <div class="cert-foot">
+            <div class="note active">Active</div>
+            <a class="verify" href="https://www.credly.com/badges/3fc83d05-f876-49d0-bbee-f08b2f871998/public_url" target="_blank" rel="noopener" aria-label="Verify AWS Certified Developer – Associate on Credly">
+              Verify on Credly
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
         </div>
         <div class="cert reveal">
           <div class="cert-logo tf">TF</div>
@@ -740,7 +753,13 @@
             <h3>HashiCorp Terraform Associate</h3>
             <div class="code">HCTA0-004 · HashiCorp</div>
           </div>
-          <div class="note active">Active</div>
+          <div class="cert-foot">
+            <div class="note active">Active</div>
+            <a class="verify" href="https://www.credly.com/badges/6d3bd712-b819-445f-84ec-8ccda9e70eae/public_url" target="_blank" rel="noopener" aria-label="Verify HashiCorp Terraform Associate on Credly">
+              Verify on Credly
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
         </div>
         <div class="cert reveal">
           <div class="cert-logo k8s">CKA</div>
@@ -748,7 +767,13 @@
             <h3>Certified Kubernetes Administrator</h3>
             <div class="code">CKA · CNCF / Linux Foundation</div>
           </div>
-          <div class="note">2024 – 2026</div>
+          <div class="cert-foot">
+            <div class="note">2024 – 2026</div>
+            <a class="verify" href="https://www.credly.com/badges/a51e005e-4f84-4c6a-8220-314c733ed9cc/public_url" target="_blank" rel="noopener" aria-label="Verify Certified Kubernetes Administrator on Credly">
+              Verify on Credly
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </div>
         </div>
       </div>
       <div class="edu reveal">
