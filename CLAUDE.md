@@ -17,7 +17,7 @@ To preview, open `index.html` in a browser or serve the folder (e.g. `python -m 
 
 ## Chat widget
 
-The AI assistant is a separate app hosted at `https://chat.akhil.website` (`CHAT_URL` in the script). It is not part of this repo. The portfolio embeds it as an iframe inside `#chatPanel`, and creates that iframe only on the first open so the page loads fast. Any element with the `data-open-chat` attribute opens the panel. Escape and a click on the backdrop close it. The panel can be expanded on desktop and is full-screen on mobile.
+The AI assistant is a separate app hosted at `https://chat.akhilpro.website` (`CHAT_URL` in the script). It is not part of this repo. The portfolio embeds it as an iframe inside `#chatPanel`, and creates that iframe only on the first open so the page loads fast. Any element with the `data-open-chat` attribute opens the panel. Escape and a click on the backdrop close it. The panel can be expanded on desktop and is full-screen on mobile.
 
 ## Content source
 
