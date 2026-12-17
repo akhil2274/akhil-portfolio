@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A personal portfolio site for a DevOps engineer, served at https://akhil.website. The whole site is one self-contained file, `index.html`, with an inline `<style>` and an inline `<script>`. There is no build step, package manager, framework, linter, or test suite.
+A personal portfolio site for a DevOps engineer, served at https://akhilpro.website. The whole site is one self-contained file, `index.html`, with an inline `<style>` and an inline `<script>`. There is no build step, package manager, framework, linter, or test suite.
 
 To preview, open `index.html` in a browser or serve the folder (e.g. `python -m http.server`).
 
@@ -21,4 +21,4 @@ The AI assistant is a separate app hosted at `https://chat.akhilpro.website` (`C
 
 ## Content source
 
-`new_resume.md` is the source resume. It is gitignored, so it may exist locally without being committed. When you update site content (experience, skills, certifications, metrics), keep `index.html` consistent with it, including the meta description and OG tags.
+`new_resume.pdf` is the source resume. It is gitignored, so it may exist locally without being committed. When you update site content (experience, skills, certifications, metrics), keep `index.html` consistent with it, including the meta description and OG tags.

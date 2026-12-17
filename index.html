@@ -7,7 +7,7 @@
   <meta name="description" content="DevOps Engineer with 5 years of experience building production-grade AWS EKS platforms with GitOps (ArgoCD), Argo Rollouts and Terraform." />
   <meta property="og:title" content="Akhileswar Reddy Madireddy · DevOps Engineer" />
   <meta property="og:description" content="AWS EKS · Kubernetes · GitOps · Terraform · Python automation. Ask my AI assistant anything about my work." />
-  <meta property="og:url" content="https://akhil.website" />
+  <meta property="og:url" content="https://akhilpro.website" />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#0a1a3a" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1a3a'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-style='italic' fill='%23ffffff' text-anchor='middle'%3EAR%3C/text%3E%3C/svg%3E" />
@@ -338,8 +338,10 @@
       display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
       background: var(--line); border: 1px solid var(--line); border-radius: 24px; overflow: hidden;
     }
-    @media (max-width: 960px) { .skills { grid-template-columns: repeat(2, 1fr); } .skill-card:last-child { grid-column: span 2; } }
-    @media (max-width: 620px) { .skills { grid-template-columns: 1fr; } .skill-card:last-child { grid-column: auto; } }
+    /* 10 cards: the first and last span two columns so the 3-column grid has no empty cells */
+    @media (min-width: 961px) { .skill-card:first-child, .skill-card:last-child { grid-column: span 2; } }
+    @media (max-width: 960px) { .skills { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 620px) { .skills { grid-template-columns: 1fr; } }
     .skill-card {
       background: #fff; padding: 32px 30px 34px; transition: background .45s var(--ease), color .45s;
       min-width: 0;
@@ -919,42 +921,47 @@
           </div>
         </div>
         <div class="skill-card spot">
-          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7z"/><path d="M3.3 7 12 12l8.7-5M12 22V12"/></svg></span><span class="idx">/02</span></div>
+          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4l1.9 5.1L18 11l-5.1 1.9L11 18l-1.9-5.1L4 11l5.1-1.9z"/><path d="M19 3v4M17 5h4M19 17v4M17 19h4"/></svg></span><span class="idx">/02</span></div>
+          <h3>AI / GenAI</h3>
+          <div class="chips"><span class="chip">AWS Bedrock</span><span class="chip">Bedrock Guardrails</span><span class="chip">LLM API Integration</span><span class="chip">Prompt Engineering</span><span class="chip">boto3</span></div>
+        </div>
+        <div class="skill-card spot">
+          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7z"/><path d="M3.3 7 12 12l8.7-5M12 22V12"/></svg></span><span class="idx">/03</span></div>
           <h3>Containers &amp; Orchestration</h3>
           <div class="chips"><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Helm</span><span class="chip">Kustomize</span></div>
         </div>
         <div class="skill-card spot">
-          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v3a6 6 0 0 0 6 6h3"/></svg></span><span class="idx">/03</span></div>
+          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v3a6 6 0 0 0 6 6h3"/></svg></span><span class="idx">/04</span></div>
           <h3>CI/CD &amp; Version Control</h3>
           <div class="chips"><span class="chip">GitHub Actions</span><span class="chip">ArgoCD</span><span class="chip">Argo Rollouts</span><span class="chip">Git</span><span class="chip">GitHub</span></div>
         </div>
         <div class="skill-card spot">
-          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></span><span class="idx">/04</span></div>
+          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></span><span class="idx">/05</span></div>
           <h3>Infrastructure as Code</h3>
           <div class="chips"><span class="chip">Terraform</span><span class="chip">CloudFormation</span></div>
         </div>
         <div class="skill-card spot">
-          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span><span class="idx">/05</span></div>
+          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span><span class="idx">/06</span></div>
           <h3>Scripting &amp; Programming</h3>
           <div class="chips"><span class="chip">Python</span><span class="chip">Bash</span></div>
         </div>
         <div class="skill-card spot">
-          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><span class="idx">/06</span></div>
+          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><span class="idx">/07</span></div>
           <h3>Observability &amp; Incidents</h3>
           <div class="chips"><span class="chip">PagerDuty</span><span class="chip">Prometheus Operator</span><span class="chip">Grafana</span></div>
         </div>
         <div class="skill-card spot">
-          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><span class="idx">/07</span></div>
+          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><span class="idx">/08</span></div>
           <h3>OS &amp; Networking</h3>
           <div class="chips"><span class="chip">Linux</span><span class="chip">Nginx</span><span class="chip">DNS</span><span class="chip">SSL/TLS</span><span class="chip">TCP/IP</span></div>
         </div>
         <div class="skill-card spot">
-          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span><span class="idx">/08</span></div>
+          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span><span class="idx">/09</span></div>
           <h3>DevOps Practices</h3>
           <div class="chips"><span class="chip">GitOps</span><span class="chip">Canary Deployment</span><span class="chip">Blue-Green Deployment</span></div>
         </div>
         <div class="skill-card spot">
-          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><span class="idx">/09</span></div>
+          <div class="skill-top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><span class="idx">/10</span></div>
           <h3>Security</h3>
           <div class="chips"><span class="chip">Gitleaks</span><span class="chip">Trivy</span></div>
         </div>
